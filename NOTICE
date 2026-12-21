@@ -1,0 +1,17 @@
+Vista4D Studio
+Independent community Windows frontend
+
+This project invokes Eyeline Labs' Vista4D repository:
+https://github.com/Eyeline-Labs/Vista4D
+Supported upstream revision: 0aebdee6384af74868c1ce392719bbe619a405ef
+
+The installer applies a small compatibility modification to Pi3X attention
+backend selection in the upstream checkout. Original upstream notices and
+licenses remain with the separately downloaded source.
+
+Pi3X and SAM3 are separately published models. Their licenses and model
+access conditions are described by their respective publishers:
+https://huggingface.co/yyfz233/Pi3X
+https://huggingface.co/facebook/sam3
+
+Blender and ComfyUI are separately installed applications.
